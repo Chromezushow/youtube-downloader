@@ -1,0 +1,164 @@
+# YouTube Downloader
+
+Save YouTube videos and audio on Windows with a few clicks. Paste a link, pick a quality and download. The app also handles Vimeo, TikTok, Twitter and most sites the yt-dlp core supports.
+
+[![Release](https://img.shields.io/github/v/release/nordbyte/youtube-downloader?color=2ea44f&label=release)](https://github.com/nordbyte/youtube-downloader/releases/latest)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)](https://github.com/nordbyte/youtube-downloader/releases/latest)
+
+## Contents
+
+- [Overview](#overview)
+- [Supported sites](#supported-sites)
+- [Quality options](#quality-options)
+- [Features](#features)
+- [At a glance](#at-a-glance)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [How to use](#how-to-use)
+- [Playlists and audio](#playlists-and-audio)
+- [FAQ](#faq)
+- [Roadmap](#roadmap)
+- [License](#license)
+
+## Overview
+
+Sometimes you want a video offline: a tutorial for a flight, a lecture, a song, a clip you keep coming back to. Browser extensions come and go and online downloaders are full of ads. This app is a small Windows program that does one job and stays out of the way.
+
+It uses the yt-dlp core under the hood, which is the most reliable downloader around. That means it supports far more than YouTube, and when a site changes, the core gets an update.
+
+The app is portable. No install, no account, no bundle of extra software. ffmpeg is included so audio and 4K video work out of the box.
+
+## Supported sites
+
+| Site | Video | Audio | Notes |
+| --- | --- | --- | --- |
+| YouTube | Yes | Yes | Up to 4K, playlists |
+| Vimeo | Yes | Yes | Up to source quality |
+| TikTok | Yes | Yes | No watermark option |
+| Twitter / X | Yes | Yes | Tweets with video |
+| Facebook | Yes | Yes | Public videos |
+| Instagram | Yes | Yes | Public posts and reels |
+| Reddit | Yes | Yes | Hosted video |
+| 1000+ others | Yes | Yes | Through yt-dlp |
+
+If a site works in yt-dlp, it likely works here.
+
+## Quality options
+
+| Option | Format | Typical size |
+| --- | --- | --- |
+| Best video | MP4, up to 4K | Large |
+| 1080p | MP4 | Medium |
+| 720p | MP4 | Small |
+| Audio only | MP3 or M4A | Small |
+| Custom | Any format the site offers | Varies |
+
+Audio only keeps the original bitrate when possible. MP3 is converted at 192 kbps by default, and you can change that in Settings.
+
+## Features
+
+- Video up to 4K
+- Audio only mode, mp3 or m4a
+- Playlist support
+- Batch paste of many links
+- Built in ffmpeg, nothing else to install
+- Subtitle download
+- Simple queue with pause and resume
+- 1000+ sites through yt-dlp
+
+## At a glance
+
+| Item | Value |
+| --- | --- |
+| Version | 1.6.0 |
+| Released | November 29, 2026 |
+| Platform | Windows 10 and 11, 64 bit |
+| Download size | 54 MB |
+| License | MIT |
+| Core | yt-dlp |
+| Max quality | 4K |
+
+## Requirements
+
+| Item | Minimum | Recommended |
+| --- | --- | --- |
+| System | Windows 10 64 bit | Windows 11 |
+| RAM | 2 GB | 4 GB |
+| Disk | 300 MB free | Space for your videos |
+| Network | Needed to download | Wired or good Wi-Fi |
+
+## Installation
+
+1. Open the [Releases page](https://github.com/nordbyte/youtube-downloader/releases/latest).
+2. Download `YtDownloader-1.6.0-win64.zip`.
+3. Unzip it anywhere, for example `C:\Tools\YtDownloader`.
+4. Run `YtDownloader.exe`.
+
+The app is portable. Settings and history live in a `data` folder next to the exe.
+
+## How to use
+
+1. Copy a video link.
+2. Paste it into the app. The title and thumbnail load.
+3. Pick quality, video or audio.
+4. Press Download. Files go to your Downloads folder by default.
+5. Watch progress in the queue.
+
+You can change the output folder in Settings. The app remembers the last quality you used.
+
+## Playlists and audio
+
+Paste a playlist link and the app queues every item. You can skip items, reorder the queue and stop after a number of files.
+
+For music, choose Audio only and pick MP3 or M4A. The app keeps tags when the source has them. If you download a long playlist, start it and leave it running.
+
+## FAQ
+
+<details>
+<summary>Is it free?</summary>
+
+Yes.
+
+</details>
+
+<details>
+<summary>Can I download private videos?</summary>
+
+Only ones you can already watch without logging in, unless you add cookies in Settings.
+
+</details>
+
+<details>
+<summary>Why is the exe flagged?</summary>
+
+Downloaders are often flagged because they fetch media. The build is signed. If Windows warns, click More info and Run anyway.
+
+</details>
+
+<details>
+<summary>What if a site stops working?</summary>
+
+Update the core from the app menu. It pulls the latest yt-dlp and fixes most broken sites.
+
+</details>
+
+<details>
+<summary>Does it convert to MP4?</summary>
+
+Yes. Video is muxed to MP4 by default. Other containers are available in Settings.
+
+</details>
+
+## Roadmap
+
+- Subtitle burn in
+- Simple trim before save
+- Dark mode
+- Scheduled downloads
+
+## License
+
+MIT. See [LICENSE](LICENSE).
+
+Download only content you have the right to keep.
