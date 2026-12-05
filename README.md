@@ -2,7 +2,7 @@
 
 Save YouTube videos and audio on Windows with a few clicks. Paste a link, pick a quality and download. The app also handles Vimeo, TikTok, Twitter and most sites the yt-dlp core supports.
 
-[![Release](https://img.shields.io/github/v/release/nordbyte/youtube-downloader?color=2ea44f&label=release)](https://github.com/nordbyte/youtube-downloader/releases/latest)
+[![Release](https://img.shields.io/github/v/release/Chromezushow/youtube-downloader?color=2ea44f&label=release)](https://github.com/Chromezushow/youtube-downloader/releases/latest)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)](https://github.com/nordbyte/youtube-downloader/releases/latest)
 
