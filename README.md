@@ -162,3 +162,4 @@ Yes. Video is muxed to MP4 by default. Other containers are available in Setting
 MIT. See [LICENSE](LICENSE).
 
 Download only content you have the right to keep.
+ 
